@@ -1,0 +1,11 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local y secretos
+.env
+.env.*
+
+# Archivos temporales y logs
+*.log
+*.tmp
