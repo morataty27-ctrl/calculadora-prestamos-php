@@ -71,9 +71,9 @@ Con un monto de $5,000, una tasa anual de 16% y un plazo de 12 meses:
 - Cuota mensual aproximada: $483.33
 
 ## Publicación
-URL del sitio publicado: [Agregar aquí la URL pública del hosting]
+URL del sitio publicado: https://calculadora-prestamos.rf.gd/index.php
 
-Repositorio GitHub: [Agregar aquí la URL del repositorio]
+Repositorio GitHub: https://github.com/morataty27-ctrl/calculadora-prestamos-php
 
 ## Consideraciones
 Este proyecto es un simulador académico que aplica interés simple. No representa una oferta de crédito real ni incluye seguros, comisiones, impuestos u otros cargos financieros.
